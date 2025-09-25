@@ -1,0 +1,14 @@
+/Users/aryawp/Documents/dotnet/studentGradingApp/bin/Debug/net9.0/studentGradingApp
+/Users/aryawp/Documents/dotnet/studentGradingApp/bin/Debug/net9.0/studentGradingApp.deps.json
+/Users/aryawp/Documents/dotnet/studentGradingApp/bin/Debug/net9.0/studentGradingApp.runtimeconfig.json
+/Users/aryawp/Documents/dotnet/studentGradingApp/bin/Debug/net9.0/studentGradingApp.dll
+/Users/aryawp/Documents/dotnet/studentGradingApp/bin/Debug/net9.0/studentGradingApp.pdb
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.AssemblyInfoInputs.cache
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.AssemblyInfo.cs
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.csproj.CoreCompileInputs.cache
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.dll
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/refint/studentGradingApp.dll
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.pdb
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/studentGradingApp.genruntimeconfig.cache
+/Users/aryawp/Documents/dotnet/studentGradingApp/obj/Debug/net9.0/ref/studentGradingApp.dll
